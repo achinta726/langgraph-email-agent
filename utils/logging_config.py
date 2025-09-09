@@ -1,0 +1,11 @@
+import logging
+
+# Keep httpx quieter; LangChain/LangGraph rely on it under the hood
+logging.getLogger("httpx").setLevel(logging.WARNING)
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s"
+)
+
+LOGGER = logging.getLogger(__name__)

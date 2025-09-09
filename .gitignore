@@ -1,0 +1,37 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables / secrets
+.env
+
+# VS Code settings (optional to ignore)
+.vscode/
+
+# OS-specific
+.DS_Store
+
+# Log or debug files
+*.log
+
+# Generated images or cache
+*.png
+*.svg
+*.mermaid
+
+# Pytest or coverage
+.pytest_cache/
+coverage.*
+htmlcov/
+
+# Jupyter checkpoints (if used)
+.ipynb_checkpoints/
+.env
+*.env
+*.env.*
+*.bak
